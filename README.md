@@ -10,13 +10,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 30 November 2026 - To: 07 December 2026
+From: 01 December 2026 - To: 08 December 2026
 
-Rust         21 hrs 33 mins        █████████▒░░░░░░░░░░░░░░░   37.13 %
-Markdown     10 hrs 46 mins        ████▓░░░░░░░░░░░░░░░░░░░░   18.56 %
-Other        10 hrs 26 mins        ████▒░░░░░░░░░░░░░░░░░░░░   17.97 %
-Bash         9 hrs 51 mins         ████▒░░░░░░░░░░░░░░░░░░░░   16.98 %
-TypeScript   1 hr 26 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.47 %
+Rust         19 hrs 51 mins        ██████████▒░░░░░░░░░░░░░░   41.67 %
+Other        15 hrs 4 mins         ████████░░░░░░░░░░░░░░░░░   31.63 %
+Bash         6 hrs 7 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   12.86 %
+Markdown     2 hrs                 █░░░░░░░░░░░░░░░░░░░░░░░░   04.20 %
+TypeScript   1 hr 26 mins          ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.01 %
 ```
 
 <!--END_SECTION:waka-->
